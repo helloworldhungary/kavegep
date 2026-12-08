@@ -1,0 +1,60 @@
+body {
+    background-color: rgb(29, 105, 15);
+    color: white;
+}
+
+label {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 3%;
+}
+
+h1 {
+    text-align: center;
+}
+
+form button {
+    padding: 100px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: white;
+    border: 3px solid black;
+    border-radius: 5px;
+    transition: transform 0.5s ease-in-out;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    filter: blur(1.5px);
+}
+
+.meret button {
+    filter: blur(0px);
+    font-size: 3rem;
+    background-color: rgb(99, 22, 154);
+}
+
+form button:hover {
+    transform: scale(1.05);
+}
+
+.meret {
+    display: none;
+}
+
+p {
+    font-size: 2rem;
+}
+
+/*gombok*/
+
+#espresso {
+    background-image: url('https://simplyfamilyrecipes.com/wp-content/uploads/2025/09/Classic-Espresso.jpg');
+}
+
+#capuccino {
+    background-image: url('https://th.bing.com/th/id/R.8215ade193c44050d380aeb6dc249cbf?rik=RQD%2bvTdFZBC8fA&pid=ImgRaw&r=0');
+}
+
+#zoldtea {
+    background-image: url('https://tse3.mm.bing.net/th/id/OIP.PHN8OQj7FpaGM53zcdUwrQHaFO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3');
+}

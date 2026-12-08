@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kávéautomata</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 class="display-2">Kávéautomata</h1>
+    <form class="termek row">
+        <label>Válassz egy terméket:</label>
+        <button class="col-sm-12 col-md-4" id="espresso" type="button" title="Espresso" onclick="Kave1()"></button>
+        <button class="col-sm-12 col-md-4" id="capuccino" type="button" title="Capuccino" onclick="Kave2()"></button>
+        <button class="col-sm-12 col-md-4" id="zoldtea" type="button" title="Zöld tea" onclick="Tea1()"></button>
+    </form>
+    <form class="meret row">
+        <label>Válassz méretet:</label>
+        <button class="col-sm-12 col-md-4" type="button" title="Kicsi méret" onclick="small()">⭐</button>
+        <button class="col-sm-12 col-md-4" type="button" title="Közepes méret" onclick="mid()">⭐⭐</button>
+        <button class="col-sm-12 col-md-4" type="button" title="Nagy méret" onclick="large()">⭐⭐⭐</button>
+    </form>
+    <p class="outputText"></p>
+    <script src="mainScript.js"></script>
+</body>
+
+</html>
